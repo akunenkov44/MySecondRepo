@@ -1,1 +1,1 @@
-﻿print("Hello from Lab 2")
+﻿print("Hello again!")
